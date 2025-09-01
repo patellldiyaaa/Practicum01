@@ -10,7 +10,7 @@ public class PersonGenerator {
     public static void main(String[] args) {
 
         File workingDirectory = new File(System.getProperty("user.dir"));
-        Path file = Paths.get(workingDirectory.getPath().toString(), "src", "person.txt");
+        Path file = Paths.get(workingDirectory.getPath().toString(), "src", "PersonTestData.txt");
 
             String ID = "";
             String firstName = "";
